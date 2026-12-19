@@ -13,4 +13,4 @@ database_id = "PASTE-THE-DATABASE-ID-HERE"
 
 [vars]
 ADMIN_NAME = "Suheyb Abdulwahid"
-ALLOWED_ORIGIN = "https://YOUR-GITHUB-USERNAME.github.io"
+ALLOWED_ORIGIN = "https://babamsi.github.io/"
