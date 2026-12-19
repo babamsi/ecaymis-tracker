@@ -1,0 +1,16 @@
+# Optional: deploy from the command line instead of the Cloudflare dashboard.
+#   npx wrangler d1 create ecaymis-tracker --jurisdiction=eu   (copy the database_id it prints below)
+#   npx wrangler secret put ADMIN_KEY                          (paste your long random key)
+#   npx wrangler deploy
+name = "ecaymis-tracker"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ecaymis-tracker"
+database_id = "PASTE-THE-DATABASE-ID-HERE"
+
+[vars]
+ADMIN_NAME = "Suheyb Abdulwahid"
+ALLOWED_ORIGIN = "https://YOUR-GITHUB-USERNAME.github.io"
